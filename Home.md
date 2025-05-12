@@ -43,13 +43,11 @@ La funcionalidad debe ofrecer una experiencia fluida y guiada a través de:
 
 - Un **formulario adaptable** que cambie dinámicamente su contenido según la categoría elegida.
 - En el caso de **fincas ganaderas**, permitir el registro de:
-  - Especies animales
-  - Cantidad de ejemplares
-  - Tipo de explotación (leche, carne, doble propósito, etc.)
+  - Cantidad de Trabajadores
+  - Indicar extensión 
 - Para **fincas agrícolas**, mostrar opciones para:
-  - Seleccionar cultivos
+  - Cantidad de Trabajadores
   - Indicar extensión cultivable
-  - Ciclos de producción
 - Las fincas **mixtas** deben combinar ambos tipos de información en una sola vista de forma intuitiva.
 - **Validación en tiempo real** de los campos requeridos, asegurando que la finca no se guarde incompleta.
 - Un diseño claro, con secciones separadas, navegación accesible y campos con ayudas visuales (íconos, descripciones o tooltips).
